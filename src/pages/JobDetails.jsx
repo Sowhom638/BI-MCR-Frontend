@@ -18,7 +18,7 @@ function JobDetails() {
                         <p className="card-text"><strong>Salary:</strong> {data?.job?.salary}</p>
                         <p className="card-text"><strong>Job Type:</strong> {data?.job?.jobType}</p>
                         <p className="card-text"><strong>Description:</strong> {data?.job?.jobDescription}</p>
-                        <div className="card-text"><strong>Qualification:</strong><br/> 
+                        <div className="card-text"><strong>Qualifications:</strong><br/> 
                         <ol>
                         {data?.job?.jobQualification.split(";").map(q=>(
                             <li>{q}</li>
